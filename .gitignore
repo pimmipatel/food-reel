@@ -1,0 +1,15 @@
+# Ignore environment variable files
+.env
+.env.*
+# Ignore node_modules
+node_modules/
+# Ignore logs
+logs
+*.log
+npm-debug.log*
+# Ignore OS files
+.DS_Store
+Thumbs.db
+# Ignore uploads and videos (if needed)
+uploads/
+videos/
